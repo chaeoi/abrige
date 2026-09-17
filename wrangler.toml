@@ -1,0 +1,7 @@
+name = "41149"
+compatibility_date = "2026-08-19"
+pages_build_output_dir = "public"
+vars = { TARGET_ORIGIN = "https://api.66hxhx.xyz" }
+
+# Set this per Pages project/environment (Dashboard -> Settings -> Variables,
+# or `wrangler pages secret put TARGET_ORIGIN`). Do not commit a real API host.
