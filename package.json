@@ -1,10 +1,10 @@
 {
-  "name": "cloudflare-pages-fixed-origin-relay",
+  "name": "abrige",
   "private": true,
   "type": "module",
   "scripts": {
     "test": "node --test",
-    "dev": "npx wrangler pages dev public",
-    "deploy": "npx wrangler pages deploy public"
+    "dev": "npx wrangler pages dev .",
+    "deploy": "npx wrangler pages deploy ."
   }
 }
